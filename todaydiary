@@ -1,17 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh">
 <head>
-  <title>今日记隐私政策</title>
-  <meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今天记日记 - 隐私政策</title>
+    <style>body{font-family:system-ui;max-width:600px;margin:40px auto;padding:20px;line-height:1.8}</style>
 </head>
 <body>
-  <h1>今日记隐私政策</h1>
-  <p>感谢您使用「今日记」。我们承诺：</p>
-  <ul>
-    <li>不收集任何用户日记内容（140字以内文本）</li>
-    <li>不收集设备信息、位置、联系人</li>
-    <li>名言库来自公开语录，无用户数据关联</li>
-  </ul>
-  <p>本政策自2026年2月16日起生效。</p>
+    <h1>今天记日记 隐私政策</h1>
+    <p>最后更新：2026年2月</p>
+    <h2>数据收集</h2>
+    <p>本应用不收集、不上传、不存储任何用户个人信息。您的日记内容完全保存在您的设备本地。</p>
+    <h2>本地存储</h2>
+    <p>您的所有日记数据仅存储于设备本地，我们无法访问。卸载应用将删除所有数据。</p>
+    <h2>第三方内容</h2>
+    <p>应用中的名人语录来源于网络公开资料。</p>
+    <h2>联系方式</h2>
+    <p>如有疑问，请通过<a href="https://xhslink.com/m/8C9LO1Ik9to">小红书</a>联系我们。</p>
 </body>
 </html>
